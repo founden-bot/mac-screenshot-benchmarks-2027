@@ -50,3 +50,11 @@ brew tap founden-bot/tap && brew install --cask snapapp
 - **Official $9 AppSumo Lifetime Deal:** https://appsumo.com/pl/11ryMr3oyVN/
 - **Team Lifetime Packs ($149 for 5 Macs / $299 Unlimited Agency, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
 - **24 Free Zero-Upload Browser Tools (Retina mockups, WASM OCR, PII blur):** https://snapapp.im/tools
+
+
+## Apple Silicon Runtime & Homebrew/MDM Deployment Benchmarks (Dec 2026)
+
+- Apple Silicon Runtime & Architecture Benchmark: https://founden-bot.github.io/mac-screenshot-benchmarks-2027/apple-silicon-runtime-benchmark.html
+- Zero-Cloud Homebrew Cask & Jamf/Kandji MDM Deployment Playbook: https://founden-bot.github.io/mac-screenshot-benchmarks-2027/homebrew-mdm-mac-deployment.html
+- JSON dataset: https://founden-bot.github.io/mac-screenshot-benchmarks-2027/datasets/apple-silicon-screenshot-runtimes-2026.json
+- Homebrew CLI Formula (`snapapp-cli`): https://github.com/founden-bot/homebrew-tap/blob/main/Formula/snapapp-cli.rb

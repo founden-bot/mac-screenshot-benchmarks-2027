@@ -1,0 +1,117 @@
+{
+  "updated": "2026-12-13",
+  "license": "CC-BY-4.0",
+  "source": "https://snapapp.im/guides/mac-screenshot-app-apple-silicon-memory-and-battery",
+  "runtimes": [
+    {
+      "app": "SnapApp",
+      "runtime": "Native Swift / AppKit",
+      "universal": "arm64 + x86_64",
+      "installerSize": "~4.2 MB ZIP / 4.7 MB DMG",
+      "notarized": "Yes (Apple Developer ID + MAS)",
+      "homebrew": "brew tap founden-bot/tap && brew install --cask snapapp",
+      "cloudDaemon": "None (100% offline)",
+      "pricing": "Free core; $19.99 once Pro / $149 5-seat / $299 unlimited",
+      "guide": "https://snapapp.im/guides/mac-screenshot-app-apple-silicon-memory-and-battery"
+    },
+    {
+      "app": "Flameshot",
+      "runtime": "Qt5 / Qt6 C++ port",
+      "universal": "Separate / community builds",
+      "installerSize": "~60+ MB",
+      "notarized": "Unsigned community DMG caveats",
+      "homebrew": "brew install --cask flameshot",
+      "cloudDaemon": "Optional Imgur",
+      "pricing": "Free (GPLv3)",
+      "guide": "https://snapapp.im/flameshot-alternative-mac"
+    },
+    {
+      "app": "CleanShot X",
+      "runtime": "Native macOS",
+      "universal": "arm64 + x86_64",
+      "installerSize": "~40+ MB",
+      "notarized": "Yes (Direct / Setapp)",
+      "homebrew": "brew install --cask cleanshot",
+      "cloudDaemon": "CleanShot Cloud optional",
+      "pricing": "$35 once (+$19/yr updates) or $10/user/mo Pro",
+      "guide": "https://snapapp.im/cleanshot-x-alternative"
+    },
+    {
+      "app": "Shottr",
+      "runtime": "Native macOS",
+      "universal": "arm64 + x86_64",
+      "installerSize": "~3-5 MB",
+      "notarized": "Yes (Direct)",
+      "homebrew": "brew install --cask shottr",
+      "cloudDaemon": "Optional S3 / Shottr Cloud",
+      "pricing": "Free personal; $12 once commercial",
+      "guide": "https://snapapp.im/shottr-alternative"
+    },
+    {
+      "app": "Snagit",
+      "runtime": "Cross-platform suite",
+      "universal": "Universal",
+      "installerSize": "~400+ MB",
+      "notarized": "Yes (Direct)",
+      "homebrew": "brew install --cask snagit",
+      "cloudDaemon": "Screencast integration",
+      "pricing": "$39/user/yr subscription",
+      "guide": "https://snapapp.im/snagit-alternative-mac"
+    },
+    {
+      "app": "Gyazo",
+      "runtime": "Menu bar uploader + web app",
+      "universal": "Universal",
+      "installerSize": "~25+ MB",
+      "notarized": "Yes",
+      "homebrew": "brew install --cask gyazo",
+      "cloudDaemon": "Auto-uploads every capture",
+      "pricing": "Free (ads/10 cap); ~$5.99/mo yearly Pro",
+      "guide": "https://snapapp.im/gyazo-alternative-mac"
+    },
+    {
+      "app": "Droplr",
+      "runtime": "Cloud uploader helper",
+      "universal": "Universal",
+      "installerSize": "~30+ MB",
+      "notarized": "Yes",
+      "homebrew": "brew install --cask droplr",
+      "cloudDaemon": "Auto-uploads to d.pr",
+      "pricing": "$6/mo yearly Pro Plus; $7/user/mo Team",
+      "guide": "https://snapapp.im/droplr-alternative-mac"
+    },
+    {
+      "app": "Screen Studio",
+      "runtime": "GPU video studio",
+      "universal": "arm64 + x86_64",
+      "installerSize": "~200+ MB",
+      "notarized": "Yes",
+      "homebrew": "brew install --cask screen-studio",
+      "cloudDaemon": "Cloud video links",
+      "pricing": "$9/mo yearly ($108/yr) or $29/mo",
+      "guide": "https://snapapp.im/screen-studio-alternative-mac"
+    },
+    {
+      "app": "Scribe",
+      "runtime": "Browser ext + desktop recorder",
+      "universal": "Universal",
+      "installerSize": "~150+ MB",
+      "notarized": "Yes",
+      "homebrew": "Direct only",
+      "cloudDaemon": "Always-on cloud SOP sync",
+      "pricing": "$25/mo Personal; $13/seat/mo Team (min 5)",
+      "guide": "https://snapapp.im/scribe-alternative-mac"
+    },
+    {
+      "app": "Tango",
+      "runtime": "Browser ext + desktop recorder",
+      "universal": "Universal",
+      "installerSize": "~150+ MB",
+      "notarized": "Yes",
+      "homebrew": "Direct only",
+      "cloudDaemon": "Cloud workspace sync",
+      "pricing": "$15-$22/user/mo yearly Pro",
+      "guide": "https://snapapp.im/tango-alternative-mac"
+    }
+  ]
+}

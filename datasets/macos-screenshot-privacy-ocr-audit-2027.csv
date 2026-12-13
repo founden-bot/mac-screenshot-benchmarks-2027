@@ -1,0 +1,9 @@
+tool,local_only_default,irreversible_solid_redaction,blur_risk_mitigation,ocr_engine,telemetry_or_cloud_account,apple_silicon_native,soc2_hipaa_friendly_workflow
+SnapApp 0.3.38,Yes,Yes,Solid pixel overwrite available,Apple Vision (on-device),No account needed to capture,Yes (Universal),Yes (zero upload)
+Shottr,Yes,Pixelate/Erase,Erase removes pixels,Apple Vision (on-device),No account needed,Yes,Yes (zero upload)
+CleanShot X Basic,Yes (if Cloud disabled),Yes,Solid blackout available,On-device,License check,Yes,Yes (with Cloud disabled)
+CleanShot X Cloud Pro,No (cloud sharing focus),Yes,Solid blackout available,On-device,Cloud account required,Yes,Requires cloud review
+TechSmith Snagit,Yes (Screencast optional),Yes (Simplify/Box),Solid shape available,Local Grab Text,TechSmith account sign-in,Yes,Yes (cloud disabled)
+Zight (CloudApp),No (auto-uploads links),Blur only,Standard blur reversible risk,Cloud,Mandatory account,Yes,Requires DPA/vendor review
+Loom Business,No (cloud video upload),No,Not designed for static PII redaction,Cloud transcript,Mandatory account,Yes,Requires DPA/vendor review
+Lightshot (Mac legacy),No (prnt.sc upload UI),No,No blur/redact tool,None,Public URL risk,No (Intel Rosetta cutoff),No

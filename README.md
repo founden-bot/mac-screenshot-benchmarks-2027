@@ -12,7 +12,7 @@ Open, machine-readable 2027 comparison reports, 3-year Total Cost of Ownership (
 
 | App | Pricing Model | Solo 3-Yr | 5-Mac 3-Yr | 15-Mac 3-Yr | Offline OCR | Solid PII Redact | Cloud Required |
 |---|---|---:|---:|---:|---|---|---|
-| **SnapApp 0.3.38** | Free / $19.99 once ($9.99 YE26 / $9 AppSumo) | **$9-$19.99** | **$149 once** | **$299 once** | Apple Vision | Yes (solid + blur) | No (100% local) |
+| **SnapApp 0.3.40** | Free / $19.99 once ($9.99 YE26 / $9 AppSumo) | **$9-$19.99** | **$149 once** | **$299 once** | Apple Vision | Yes (solid + blur) | No (100% local) |
 | CleanShot X Basic | $35 + $19/yr updates | $73 | $365 | $1,095 | On-device | Yes | Optional |
 | CleanShot X Cloud Pro | $120/seat/yr | $360 | $1,800 | $5,400 | On-device | Yes | Cloud core |
 | TechSmith Snagit | $39-$48/seat/yr | $117-$144 | $585-$720 | $1,755-$2,160 | Local | Yes | Optional |
@@ -45,7 +45,7 @@ Open, machine-readable 2027 comparison reports, 3-year Total Cost of Ownership (
 brew tap founden-bot/tap && brew install --cask snapapp
 ```
 
-- **Notarized Direct Mac Download (v0.3.38, macOS 14+ Universal):** https://snapapp.im/download
+- **Notarized Direct Mac Download (v0.3.40, macOS 14+ Universal):** https://snapapp.im/download
 - **Solo Pro Lifetime ($19.99 regular / $9.99 with code `SNAPAPPYE26` through Dec 31, 2026):** https://snapapp.im/pricing
 - **Official $9 AppSumo Lifetime Deal:** https://appsumo.com/pl/11ryMr3oyVN/
 - **Team Lifetime Packs ($149 for 5 Macs / $299 Unlimited Agency, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
@@ -58,3 +58,10 @@ brew tap founden-bot/tap && brew install --cask snapapp
 - Zero-Cloud Homebrew Cask & Jamf/Kandji MDM Deployment Playbook: https://founden-bot.github.io/mac-screenshot-benchmarks-2027/homebrew-mdm-mac-deployment.html
 - JSON dataset: https://founden-bot.github.io/mac-screenshot-benchmarks-2027/datasets/apple-silicon-screenshot-runtimes-2026.json
 - Homebrew CLI Formula (`snapapp-cli`): https://github.com/founden-bot/homebrew-tap/blob/main/Formula/snapapp-cli.rb
+
+## December 2026 / 2027 Christmas New-Mac Switcher Updates (v0.3.40)
+
+- **New MacBook Setup Checklist & Interactive Win+Shift+S Translator:** https://snapapp.im/new-mac-setup-from-windows
+- **Windows 11 Snipping Tool vs Built-In macOS Shift+Command+5 (12-Feature Matrix):** https://snapapp.im/windows-snipping-tool-vs-mac-screenshot
+- **Read-Only MCP Server (v1.0.5, `im.snapapp/mac-screenshots`):** https://snapapp.im/api/mcp (adds `compare_windows_snipping_tool_vs_mac`)
+- **Year-End Direct Offer (through Dec 31, 2026):** SnapApp Pro Lifetime $9.99 once with code `SNAPAPPYE26` (50% off $19.99, all updates forever) at https://snapapp.im/pricing#buy

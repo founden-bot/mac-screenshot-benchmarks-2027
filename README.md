@@ -12,7 +12,7 @@ Open, machine-readable 2027 comparison reports, 3-year Total Cost of Ownership (
 
 | App | Pricing Model | Solo 3-Yr | 5-Mac 3-Yr | 15-Mac 3-Yr | Offline OCR | Solid PII Redact | Cloud Required |
 |---|---|---:|---:|---:|---|---|---|
-| **SnapApp 0.3.40** | Free / $19.99 once ($9.99 YE26 / $9 AppSumo) | **$9-$19.99** | **$149 once** | **$299 once** | Apple Vision | Yes (solid + blur) | No (100% local) |
+| **SnapApp 0.3.40** | Free / $19.99 once ($9.99 YE26) | **$9.99-$19.99** | **$149 once** | **$299 once** | Apple Vision | Yes (solid + blur) | No (100% local) |
 | CleanShot X Basic | $35 + $19/yr updates | $73 | $365 | $1,095 | On-device | Yes | Optional |
 | CleanShot X Cloud Pro | $120/seat/yr | $360 | $1,800 | $5,400 | On-device | Yes | Cloud core |
 | TechSmith Snagit | $39-$48/seat/yr | $117-$144 | $585-$720 | $1,755-$2,160 | Local | Yes | Optional |
@@ -47,7 +47,7 @@ brew tap founden-bot/tap && brew install --cask snapapp
 
 - **Notarized Direct Mac Download (v0.3.40, macOS 14+ Universal):** https://snapapp.im/download
 - **Solo Pro Lifetime ($19.99 regular / $9.99 with code `SNAPAPPYE26` through Dec 31, 2026):** https://snapapp.im/pricing
-- **Official $9 AppSumo Lifetime Deal:** https://appsumo.com/pl/11ryMr3oyVN/
+- **Solo Lifetime on itch.io ($9.99 once):** https://snapapp.itch.io/snapapp-pro-mac
 - **Team Lifetime Packs ($149 for 5 Macs / $299 Unlimited Agency, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
 - **24 Free Zero-Upload Browser Tools (Retina mockups, WASM OCR, PII blur):** https://snapapp.im/tools
 

@@ -8,7 +8,7 @@
     "direct_download": "https://snapapp.im/download",
     "pricing": "https://snapapp.im/pricing",
     "teams": "https://snapapp.im/teams",
-    "appsumo_offer": "https://appsumo.com/pl/11ryMr3oyVN/",
+    "itch_io": "https://snapapp.itch.io/snapapp-pro-mac",
     "homebrew": "brew tap founden-bot/tap && brew install --cask snapapp"
   },
   "apps": [
@@ -17,7 +17,7 @@
       "version_platform": "0.3.38 (macOS 14+ Universal)",
       "architecture": "Native Swift / AppKit (~4.4 MB)",
       "pricing_model": "Free core + One-time Lifetime or Team Pack",
-      "solo_price_usd": "Free / $19.99 once ($9.99 YE26 / $9 AppSumo)",
+      "solo_price_usd": "Free / $19.99 once ($9.99 YE26)",
       "solo_3yr_usd": 19.99,
       "team_5_3yr_usd": 149.0,
       "team_15_3yr_usd": 299.0,

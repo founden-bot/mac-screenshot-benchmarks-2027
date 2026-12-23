@@ -14,8 +14,8 @@
   "apps": [
     {
       "app": "SnapApp",
-      "version_platform": "0.3.38 (macOS 14+ Universal)",
-      "architecture": "Native Swift / AppKit (~4.4 MB)",
+      "version_platform": "0.3.45 (macOS 14+ Universal)",
+      "architecture": "Native Swift / AppKit (~5.7 MB)",
       "pricing_model": "Free core + One-time Lifetime or Team Pack",
       "solo_price_usd": "Free / $19.99 once ($9.99 YE26)",
       "solo_3yr_usd": 19.99,
@@ -25,8 +25,8 @@
       "solid_pii_redaction": "Yes (irreversible blackout + blur)",
       "numbered_steps": "Yes (auto 1-2-3 badges)",
       "cloud_upload_required": "No (zero upload by default)",
-      "screen_recording": "No (static screenshots only)",
-      "scrolling_capture": "No",
+      "screen_recording": "No (still pictures only)",
+      "scrolling_capture": "Yes (free up to 3 screens, any length with Pro)",
       "distribution": "Direct DMG, Homebrew Cask, Mac App Store, Setapp",
       "best_for": "Mac teams & individuals replacing per-seat screenshot subscriptions with local privacy and one-time licensing"
     },

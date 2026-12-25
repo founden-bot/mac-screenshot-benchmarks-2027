@@ -71,5 +71,5 @@ brew tap founden-bot/tap && brew install --cask snapapp
 
 - **Compliance, HR, Legal, Finance, Healthcare & Support Redaction Hub:** [https://snapapp.im/compliance-screenshots](https://snapapp.im/compliance-screenshots)
 - **IT Security Architecture, Network Allowlist & Vendor Review PDF:** [https://snapapp.im/security](https://snapapp.im/security)
-- **Screenshot & PDF Redaction Leak Inspector (Web + Open-Source CLI):** [https://snapapp.im/tools/redaction-leak-check](https://snapapp.im/tools/redaction-leak-check) | [founden-bot/redaction-leak-check](https://github.com/founden-bot/redaction-leak-check)
+- **Screenshot & PDF Redaction Leak Inspector (Web + Open-Source CLI):** [https://snapapp.im/tools/redaction-leak-check](https://snapapp.im/tools/redaction-leak-check) | [tools/redaction-leak-check](https://github.com/founden-bot/snapapp/tree/main/tools/redaction-leak-check)
 - **Full Regulated-Teams Guide:** [https://snapapp.im/blog/local-screenshot-redaction-sop-guide-regulated-teams](https://snapapp.im/blog/local-screenshot-redaction-sop-guide-regulated-teams)

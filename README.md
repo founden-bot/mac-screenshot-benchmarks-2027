@@ -65,3 +65,11 @@ brew tap founden-bot/tap && brew install --cask snapapp
 - **Windows 11 Snipping Tool vs Built-In macOS Shift+Command+5 (12-Feature Matrix):** https://snapapp.im/windows-snipping-tool-vs-mac-screenshot
 - **Read-Only MCP Server (v1.0.5, `im.snapapp/mac-screenshots`):** https://snapapp.im/api/mcp (adds `compare_windows_snipping_tool_vs_mac`)
 - **Year-End Direct Offer (through Dec 31, 2026):** SnapApp Pro Lifetime $9.99 once with code `SNAPAPPYE26` (50% off $19.99, all updates forever) at https://snapapp.im/pricing#buy
+
+
+## Local-First Security & Regulated-Team Resources (December 2026 / January 2027 Audits)
+
+- **Compliance, HR, Legal, Finance, Healthcare & Support Redaction Hub:** [https://snapapp.im/compliance-screenshots](https://snapapp.im/compliance-screenshots)
+- **IT Security Architecture, Network Allowlist & Vendor Review PDF:** [https://snapapp.im/security](https://snapapp.im/security)
+- **Screenshot & PDF Redaction Leak Inspector (Web + Open-Source CLI):** [https://snapapp.im/tools/redaction-leak-check](https://snapapp.im/tools/redaction-leak-check) | [founden-bot/redaction-leak-check](https://github.com/founden-bot/redaction-leak-check)
+- **Full Regulated-Teams Guide:** [https://snapapp.im/blog/local-screenshot-redaction-sop-guide-regulated-teams](https://snapapp.im/blog/local-screenshot-redaction-sop-guide-regulated-teams)

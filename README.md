@@ -12,7 +12,7 @@ Open, machine-readable 2027 comparison reports, 3-year Total Cost of Ownership (
 
 | App | Pricing Model | Solo 3-Yr | 5-Mac 3-Yr | 15-Mac 3-Yr | Offline OCR | Solid PII Redact | Cloud Required |
 |---|---|---:|---:|---:|---|---|---|
-| **SnapApp 0.3.46** | Free / $19.99 once ($9.99 YE26) | **$9.99-$19.99** | **$149 once** | **$299 once** | Apple Vision | Yes (solid + blur) | No (100% local) |
+| **SnapApp 0.3.46** | Free / $19.99 once ($9.99 YE26) | **$9.99-$19.99** | **$79 once** | **$299 once** | Apple Vision | Yes (solid + blur) | No (100% local) |
 | CleanShot X Basic | $35 + $19/yr updates | $73 | $365 | $1,095 | On-device | Yes | Optional |
 | CleanShot X Cloud Pro | $120/seat/yr | $360 | $1,800 | $5,400 | On-device | Yes | Cloud core |
 | TechSmith Snagit | $39-$48/seat/yr | $117-$144 | $585-$720 | $1,755-$2,160 | Local | Yes | Optional |
@@ -48,7 +48,7 @@ brew tap founden-bot/tap && brew install --cask snapapp
 - **Notarized Direct Mac Download (v0.3.46, macOS 14+ Universal):** https://snapapp.im/download
 - **Solo Pro Lifetime ($19.99 regular / $9.99 with code `SNAPAPPYE26` through Dec 31, 2026):** https://snapapp.im/pricing
 - **Solo Lifetime on itch.io ($9.99 once):** https://snapapp.itch.io/snapapp-pro-mac
-- **Team Lifetime Packs ($149 for 5 Macs / $299 Unlimited Agency, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
+- **Team Lifetime Packs ($79 for 5 Macs / $299 Unlimited Agency, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
 - **24 Free Zero-Upload Browser Tools (Retina mockups, WASM OCR, PII blur):** https://snapapp.im/tools
 
 
@@ -77,11 +77,11 @@ brew tap founden-bot/tap && brew install --cask snapapp
 ## December 26, 2026 Ecosystem Update (Verified Pricing & Developer Tools)
 
 - **Mac App v0.3.46 (Apple Silicon & Intel, macOS 14+):** `brew tap founden-bot/tap && brew install --cask snapapp` or [snapapp.im/download](https://snapapp.im/download).
-- **Mac Team Lifetime Licences (one-time Stripe Checkout, instant VAT/EIN invoice):** 5 Macs **$149 once** ($29.80/Mac), 10 Macs **$249 once** ($24.90/Mac), Unlimited Macs **$299 once** for the whole organization ([snapapp.im/teams](https://snapapp.im/teams)).
+- **Mac Team Lifetime Licences (one-time Stripe Checkout, instant VAT/EIN invoice):** 5 Macs **$79 once** ($15.80/Mac), 10 Macs **$139 once** ($13.90/Mac), Unlimited Macs **$299 once** for the whole organization ([snapapp.im/teams](https://snapapp.im/teams)).
 - **Interactive Bug-Report & SOP Templates (Jira, Linear, Notion, GitHub Issues):** [snapapp.im/templates](https://snapapp.im/templates) and hosted unlisted sharing with 20% teammate discount (`TEAMSHARE20`) at [snapapp.im/share](https://snapapp.im/share).
 - **AI Secret Redaction Benchmark (670/672 secrets hidden locally, Zenodo DOI `10.5281/zenodo.25643298`):** [snapapp.im/tools/hide-secrets-in-screenshot](https://snapapp.im/tools/hide-secrets-in-screenshot).
 - **SnapApp Annotate Web SDK ($199 One Product / $499 Company / $1,490 OEM, 24 KB gzipped, 10 plugins):** [snapapp.im/annotate](https://snapapp.im/annotate) | StackBlitz examples: [github.com/founden-bot/snapapp-annotate/tree/main/examples](https://github.com/founden-bot/snapapp-annotate/tree/main/examples) | MIT Self-Hosted Bug-Report Widget (Jira/Linear/GitHub/Webhook): [github.com/founden-bot/self-hosted-bug-report-widget](https://github.com/founden-bot/self-hosted-bug-report-widget).
 - **AI Agent & MCP Discovery:** [snapapp.im/agents.md](https://snapapp.im/agents.md) | [snapapp.im/llms.txt](https://snapapp.im/llms.txt) | Official MCP Registry `im.snapapp/mac-screenshots` v1.7.0 (`https://snapapp.im/api/mcp`).
-- **Zero-Install Bug-Report Demo & Instant Free Account:** Try a live annotated capture in-browser at [snapapp.im/s/demo-bug-report](https://snapapp.im/s/demo-bug-report) (includes 20% off Mac Team Packs with `TEAMSHARE20` -> $119.20 for 5 Macs) or create a free workspace account at [snapapp.im/login?mode=signup&next=/app](https://snapapp.im/login?mode=signup&next=/app).
+- **Zero-Install Bug-Report Demo & Instant Free Account:** Try a live annotated capture in-browser at [snapapp.im/s/demo-bug-report](https://snapapp.im/s/demo-bug-report) (includes 20% off Mac Team Packs with `TEAMSHARE20` -> $63.20 for 5 Macs) or create a free workspace account at [snapapp.im/login?mode=signup&next=/app](https://snapapp.im/login?mode=signup&next=/app).
 - **Live Tiptap 2/3 Image Editor on npm (`tiptap-image-editor@1.0.0`, MIT):** `npm install tiptap-image-editor` ([npmjs.com/package/tiptap-image-editor](https://www.npmjs.com/package/tiptap-image-editor)) | Live demo: [snapapp.im/annotate/tiptap](https://snapapp.im/annotate/tiptap) | StackBlitz React + Tiptap 3 sandbox: [stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react).
 - **7 Drop-In MIT QA, PR, Linear, Jira, Docs & CI Redaction Templates:** [github.com/founden-bot/self-hosted-bug-report-widget/tree/main/templates](https://github.com/founden-bot/self-hosted-bug-report-widget/tree/main/templates) and [PR Secret-Redaction CI Workflow](https://github.com/founden-bot/hide-secrets-in-screenshots/blob/main/examples/pr-screenshot-redaction-check.yml).

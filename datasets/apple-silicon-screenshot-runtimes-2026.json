@@ -11,7 +11,7 @@
       "notarized": "Yes (Apple Developer ID + MAS)",
       "homebrew": "brew tap founden-bot/tap && brew install --cask snapapp",
       "cloudDaemon": "None (100% offline)",
-      "pricing": "Free core; $19.99 once Pro / $149 5-seat / $299 unlimited",
+      "pricing": "Free core; $19.99 once Pro / $79 5-seat / $299 unlimited",
       "guide": "https://snapapp.im/guides/mac-screenshot-app-apple-silicon-memory-and-battery"
     },
     {

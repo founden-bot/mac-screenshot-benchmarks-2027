@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offline PDF Redaction Leak Benchmark (January 2027) | Mac Preview vs Adobe Acrobat Pro vs SnapApp</title>
+<meta name="description" content="Reproducible January 2027 byte-level PDF redaction benchmark testing US SSN, EIN, HIPAA MRN, Medicare MBI, and EU/JP national IDs across Preview shapes, manual redaction, and destructive offline flattening.">
+<link rel="canonical" href="https://snapapp.im/blog/does-mac-preview-truly-redact-pdfs-tested-2027">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#F8F9FC;color:#111827;margin:0;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:40px 20px}
+.card{background:#fff;border:1px solid #E5E7EB;border-radius:16px;padding:24px;margin:20px 0}
+h1{font-size:2rem;line-height:1.2;margin:0 0 12px}
+h2{font-size:1.35rem;margin:24px 0 10px}
+a{color:#0075DE;font-weight:600}
+.cta{display:inline-block;background:#0075DE;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;margin:6px 10px 6px 0}
+.cta.sec{background:#D9ECFA;color:#111827}
+table{width:100%;border-collapse:collapse;font-size:0.92rem;margin:14px 0}
+th,td{border-bottom:1px solid #E5E7EB;padding:10px 8px;text-align:left}
+th{background:#F8F9FC}
+code{background:#F3F4F6;padding:2px 6px;border-radius:6px;font-size:0.88em}
+</style>
+</head>
+<body>
+<main>
+  <p><strong>Empirical Security Benchmark · Verified 2027-01-02</strong></p>
+  <h1>Offline PDF Redaction Leak Benchmark (January 2027): Mac Preview vs Adobe Acrobat Pro vs SnapApp</h1>
+  <p>Tested across 9 synthetic US, EU, and Japan compliance identifiers (US SSN, Employer EIN, HIPAA MRN, Medicare MBI, German Steuer-ID, French NIR, Spanish DNI, Italian Codice Fiscale, Japanese My Number) plus PDF <code>/Info</code> and XMP metadata streams.</p>
+  <div>
+    <a class="cta" href="https://snapapp.im/tools/redact-pdf?utm_source=github_pages&utm_medium=benchmark&utm_campaign=pdf2027">Open Permanent Offline PDF Redactor (0 Uploads)</a>
+    <a class="cta sec" href="https://snapapp.im/redact-pdf-offline?utm_source=github_pages&utm_medium=benchmark&utm_campaign=pdf2027">Compare vs Adobe Acrobat Pro ($239.88/yr)</a>
+    <a class="cta sec" href="https://snapapp.im/tools/redaction-leak-check?utm_source=github_pages&utm_medium=benchmark&utm_campaign=pdf2027">Inspect Your PDF for Leaks</a>
+  </div>
+
+  <div class="card">
+    <h2>1. Byte-Level Leak Results (Reproducible via Node.js)</h2>
+    <table>
+      <thead><tr><th>Fixture</th><th>Surviving Text Ops</th><th>Font Objs</th><th>/Info Keys</th><th>XMP</th><th>Leaked PII (of 9)</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td><code>overlay-black-box.pdf</code> (Preview Shape / pdf-lib)</td><td>9</td><td>2</td><td>3</td><td>Yes</td><td><strong>9 / 9</strong></td><td>FAIL</td></tr>
+        <tr><td><code>partial-redact-meta.pdf</code> (Manual Box + Unstripped Meta)</td><td>1</td><td>2</td><td>3</td><td>Yes</td><td><strong>1 / 9</strong></td><td>FAIL</td></tr>
+        <tr><td><code>flattened-zero-leak.pdf</code> (SnapApp Destructive Flattening)</td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>No</strong></td><td><strong>0 / 9</strong></td><td><strong>PASS</strong></td></tr>
+      </tbody>
+    </table>
+    <p>Source script &amp; raw JSON/CSV: <a href="https://github.com/founden-bot/snapapp/tree/main/benchmarks/offline-pdf-redaction-2027">github.com/founden-bot/snapapp/tree/main/benchmarks/offline-pdf-redaction-2027</a></p>
+  </div>
+
+  <div class="card">
+    <h2>2. 3-Year Cost &amp; Privacy Matrix (Verified January 2027)</h2>
+    <table>
+      <thead><tr><th>Tool</th><th>Zero Uploads</th><th>Auto-PII (US/EU/JP)</th><th>Batch Folder ZIP</th><th>SHA-256 Proof</th><th>3-Year Cost (1 Seat)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>SnapApp Pro Offline Redactor</strong></td><td>Yes (Browser + Mac/Win)</td><td>Yes (9+ checksums + lists)</td><td>Yes</td><td>PDF + JSON</td><td><strong>$12.99 once</strong> (<code>SNAPAPP2027</code> through Jan 15, reg. $19.99)</td></tr>
+        <tr><td>Adobe Acrobat Pro (Annual)</td><td>Desktop install</td><td>Search &amp; redact</td><td>Action Wizard</td><td>No</td><td><strong>$719.64</strong> ($239.88/yr; 50% cancel fee)</td></tr>
+        <tr><td>Smallpdf / iLovePDF / Sejda</td><td>No (uploads files)</td><td>Limited</td><td>Paid</td><td>No</td><td>$252 to $432</td></tr>
+        <tr><td>macOS Preview (Tools &gt; Redact)</td><td>Yes (Mac only)</td><td>No</td><td>No</td><td>No</td><td>$0 (manual boxes only; /Info persists)</td></tr>
+      </tbody>
+    </table>
+    <p>Teams: <a href="https://snapapp.im/teams?utm_source=github_pages&utm_medium=benchmark&utm_campaign=pdf2027">5-Seat Team $51.35 once (through Jan 15, reg. $79) or Unlimited Org $194.35 once</a> with instant Stripe VAT/EIN invoice. Localized compliance pages: <a href="https://snapapp.im/de/pdf-schwaerzen-offline">DE</a> · <a href="https://snapapp.im/fr/biffer-pdf-hors-ligne">FR</a> · <a href="https://snapapp.im/es/censurar-pdf-sin-conexion">ES</a> · <a href="https://snapapp.im/it/oscurare-pdf-offline">IT</a> · <a href="https://snapapp.im/ja/pdf-kuro-nuri-offline">JA</a>.</p>
+  </div>
+</main>
+</body>
+</html>

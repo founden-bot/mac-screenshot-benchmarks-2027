@@ -46,7 +46,7 @@ brew tap founden-bot/tap && brew install --cask snapapp
 ```
 
 - **Notarized Direct Mac Download (v0.3.46, macOS 14+ Universal):** https://snapapp.im/download
-- **Solo Pro Lifetime ($19.99 regular / $9.99 with code `SNAPAPPYE26` through Dec 31, 2026):** https://snapapp.im/pricing
+- **Solo Pro Lifetime ($19.99 regular / $12.99 with code `SNAPAPP2027` through Jan 15, 2027):** https://snapapp.im/pricing
 - **Solo Lifetime on itch.io ($9.99 once):** https://snapapp.itch.io/snapapp-pro-mac
 - **Team Lifetime Packs ($79 for 5 Macs / $299 Unlimited Agency, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
 - **24 Free Zero-Upload Browser Tools (Retina mockups, WASM OCR, PII blur):** https://snapapp.im/tools
@@ -64,7 +64,7 @@ brew tap founden-bot/tap && brew install --cask snapapp
 - **New MacBook Setup Checklist & Interactive Win+Shift+S Translator:** https://snapapp.im/new-mac-setup-from-windows
 - **Windows 11 Snipping Tool vs Built-In macOS Shift+Command+5 (12-Feature Matrix):** https://snapapp.im/windows-snipping-tool-vs-mac-screenshot
 - **Read-Only MCP Server (v1.0.5, `im.snapapp/mac-screenshots`):** https://snapapp.im/api/mcp (adds `compare_windows_snipping_tool_vs_mac`)
-- **Year-End Direct Offer (through Dec 31, 2026):** SnapApp Pro Lifetime $9.99 once with code `SNAPAPPYE26` (50% off $19.99, all updates forever) at https://snapapp.im/pricing#buy
+- **New Year 2027 Direct Offer (through Jan 15, 2027):** SnapApp Pro Lifetime $12.99 once with code `SNAPAPP2027` (35% off $19.99) and Team Packs from $51.35 once with `SNAPAPP2027TEAM` (5/10/Unlimited Macs, instant Stripe VAT/EIN invoice) at https://snapapp.im/pricing#buy
 
 
 ## Local-First Security & Regulated-Team Resources (December 2026 / January 2027 Audits)
@@ -85,3 +85,5 @@ brew tap founden-bot/tap && brew install --cask snapapp
 - **Zero-Install Bug-Report Demo & Instant Free Account:** Try a live annotated capture in-browser at [snapapp.im/s/demo-bug-report](https://snapapp.im/s/demo-bug-report) (includes 20% off Mac Team Packs with `TEAMSHARE20` -> $63.20 for 5 Macs) or create a free workspace account at [snapapp.im/login?mode=signup&next=/app](https://snapapp.im/login?mode=signup&next=/app).
 - **Live Tiptap 2/3 Image Editor on npm (`tiptap-image-editor@1.0.0`, MIT):** `npm install tiptap-image-editor` ([npmjs.com/package/tiptap-image-editor](https://www.npmjs.com/package/tiptap-image-editor)) | Live demo: [snapapp.im/annotate/tiptap](https://snapapp.im/annotate/tiptap) | StackBlitz React + Tiptap 3 sandbox: [stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react).
 - **7 Drop-In MIT QA, PR, Linear, Jira, Docs & CI Redaction Templates:** [github.com/founden-bot/self-hosted-bug-report-widget/tree/main/templates](https://github.com/founden-bot/self-hosted-bug-report-widget/tree/main/templates) and [PR Secret-Redaction CI Workflow](https://github.com/founden-bot/hide-secrets-in-screenshots/blob/main/examples/pr-screenshot-redaction-check.yml).
+
+- **2027 Support-Docs, Help-Center & QA Mac Screenshot Benchmark (7 Tools + 3-Year TCO):** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/support-docs-qa-mac-screenshots-2027.html

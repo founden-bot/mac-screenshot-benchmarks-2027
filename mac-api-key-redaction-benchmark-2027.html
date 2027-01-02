@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Best Mac Screenshot Tool for Redacting API Keys, Tokens &amp; PII in QA &amp; Docs (2027 Benchmark)</title>
+  <meta name="description" content="2027 empirical comparison of Mac screenshot tools (SnapApp 0.3.54, CleanShot X, Shottr, Snagit, macOS Preview) for offline API key, JWT, SSN, and PII auto-redaction in QA bug reports, support tickets, and SaaS docs." />
+  <link rel="canonical" href="https://founden-bot.github.io/mac-screenshot-benchmarks-2027/mac-api-key-redaction-benchmark-2027.html" />
+  <style>
+    :root { --primary: #0075DE; --ink: #0F172A; --muted: #475569; --border: #CBD5E1; --bg: #F8F9FC; --white: #FFFFFF; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    header { background: var(--white); border-bottom: 1px solid var(--border); padding: 14px 20px; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 24px 20px 64px; }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 22px; }
+    h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+    h2 { font-size: 20px; margin: 0 0 12px; }
+    p { margin: 0 0 14px; color: #1E293B; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 12px 0; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { background: #F1F5F9; font-weight: 600; }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: #F1F5F9; border-radius: 6px; }
+    code { padding: 2px 6px; }
+    pre { padding: 12px 14px; overflow-x: auto; }
+    .cta { display: inline-block; background: var(--primary); color: #fff; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 8px; margin-right: 10px; margin-top: 6px; }
+    .cta.sec { background: #0F172A; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="max-width:920px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+      <a href="./index.html" style="font-weight:700;color:#0075DE;text-decoration:none;">2027 Mac Screenshot Benchmarks</a>
+      <nav style="display:flex;gap:16px;font-size:14px;">
+        <a href="./index.html" style="color:#475569;text-decoration:none;">All Benchmarks</a>
+        <a href="./docs-screenshot-guard-2027.html" style="color:#475569;text-decoration:none;">Docs Guard CLI</a>
+        <a href="https://github.com/founden-bot/snapapp/releases/tag/v0.3.54" style="color:#0075DE;text-decoration:none;font-weight:600;">SnapApp 0.3.54 DMG</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="card">
+      <div class="meta">Updated January 2, 2027 · Empirical macOS 14+ QA, Support &amp; Compliance Screenshot Audit</div>
+      <h1>Best Mac Screenshot Tool for Redacting API Keys, Tokens &amp; PII in QA Bug Reports and Docs (2027)</h1>
+      <p>QA engineers, support teams, security analysts, and SaaS technical writers regularly paste browser, terminal, and admin-console screenshots into Jira, Linear, GitHub Issues, Zendesk, and public docs. Manual Gaussian blur and pixelation both fail two real-world checks: operators miss secondary credentials in DevTools or terminal tabs, and low-radius blur can leak short tokens or leave EXIF/tEXt metadata intact.</p>
+      <p><strong>SnapApp 0.3.54</strong> (6.1 MB Apple-notarized Universal DMG, zero cloud uploads) adds offline on-device detection for <strong>Stripe, GitHub, AWS, Slack, Google API keys, JWT bearer tokens, and US SSNs</strong> alongside email addresses, phone numbers, and payment card numbers using Apple Vision OCR, surfacing <strong>1-click opaque solid redaction</strong> right before you copy.</p>
+      <div>
+        <a class="cta" href="https://github.com/founden-bot/snapapp/releases/download/v0.3.54/SnapApp-0.3.54.dmg">Download Notarized 0.3.54 DMG (6.1 MB)</a>
+        <a class="cta sec" href="https://snapapp.im/qa-screenshots-mac?utm_source=github_pages&utm_medium=benchmark&utm_campaign=api_key_redaction_2027">QA Redaction Guide &amp; Pro ($12.99 Once)</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2027 Comparison Matrix: CleanShot X vs Shottr vs Snagit vs macOS Preview vs SnapApp 0.3.54</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Mac Screenshot App</th>
+            <th>Offline Auto-Detection (API Keys, JWT, SSN, PII)</th>
+            <th>Destructive Solid Pixel Redaction</th>
+            <th>Zero Cloud Upload Default</th>
+            <th>Install Size &amp; Homebrew</th>
+            <th>2027 Pricing</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>SnapApp 0.3.54</strong></td>
+            <td><strong>Yes</strong> (Stripe, AWS, GitHub, Slack, Google, JWT, SSN, email, phone, card via Apple Vision OCR)</td>
+            <td><strong>Yes</strong> (1-click opaque solid fill; also blur/pixelate)</td>
+            <td><strong>Yes</strong> (100% local, zero telemetry)</td>
+            <td>6.1 MB notarized DMG · <code>brew install --cask founden-bot/tap/snapapp</code></td>
+            <td>Free core; Pro Lifetime <strong>$12.99</strong> once (<code>SNAPAPP2027</code> through Jan 15; $19.99 regular; $9.99 first week in-app); 5-seat Team <strong>$51.35</strong></td>
+          </tr>
+          <tr>
+            <td><strong>CleanShot X</strong></td>
+            <td>No (manual brush/blur)</td>
+            <td>Manual blur, pixelate, or solid box</td>
+            <td>Cloud sharing enabled by default on Cloud plan</td>
+            <td>~45 MB DMG · Homebrew</td>
+            <td>$29 one-time + $19/yr updates, or $10/mo Cloud Pro</td>
+          </tr>
+          <tr>
+            <td><strong>Shottr</strong></td>
+            <td>No (manual erase/pixelate)</td>
+            <td>Manual pixelation / blur</td>
+            <td>Yes</td>
+            <td>~5 MB DMG · Homebrew</td>
+            <td>Free basic / $12+ Friends license</td>
+          </tr>
+          <tr>
+            <td><strong>Snagit</strong></td>
+            <td>No (manual Simplify/blur)</td>
+            <td>Manual shapes / blur</td>
+            <td>Optional Screencast cloud</td>
+            <td>~400 MB+ installer</td>
+            <td>$39/yr subscription</td>
+          </tr>
+          <tr>
+            <td><strong>macOS Preview</strong></td>
+            <td>No</td>
+            <td>Vector box on PDFs unless explicitly flattened</td>
+            <td>Yes</td>
+            <td>Built into macOS</td>
+            <td>Free</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Secret Patterns Caught Locally in SnapApp 0.3.54 (Apple Vision OCR)</h2>
+      <ul>
+        <li><strong>Stripe keys:</strong> <code>sk_live_...</code>, <code>pk_live_...</code>, <code>rk_live_...</code></li>
+        <li><strong>GitHub tokens:</strong> <code>ghp_...</code>, <code>github_pat_...</code>, <code>gho_...</code></li>
+        <li><strong>AWS access keys:</strong> <code>AKIA...</code></li>
+        <li><strong>Slack tokens:</strong> <code>xoxb-...</code>, <code>xoxp-...</code></li>
+        <li><strong>Google API keys:</strong> <code>AIza...</code></li>
+        <li><strong>JWT bearer tokens:</strong> three-part Base64URL <code>eyJ...</code></li>
+        <li><strong>Personal &amp; financial PII:</strong> US SSNs (<code>XXX-XX-XXXX</code>), emails, phone numbers, credit/debit card numbers</li>
+      </ul>
+      <p>Install via Homebrew in one command:</p>
+      <pre>brew install --cask founden-bot/tap/snapapp</pre>
+      <p>For repository-level CI/CD verification of EXIF/iTXt/tEXt metadata and Acropalypse truncation leaks in docs PNGs, pair SnapApp with our zero-dependency MIT CLI <a href="https://www.npmjs.com/package/docs-screenshot-guard">docs-screenshot-guard</a> (<code>npx docs-screenshot-guard ./docs</code>) or test a single file locally in the browser at <a href="https://snapapp.im/tools/redaction-leak-check?utm_source=github_pages&utm_medium=benchmark&utm_campaign=api_key_redaction_2027">snapapp.im/tools/redaction-leak-check</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

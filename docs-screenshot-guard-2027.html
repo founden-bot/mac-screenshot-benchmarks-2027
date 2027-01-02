@@ -21,7 +21,7 @@
 <body>
   <p><a href="./index.html">&larr; All 2027 Mac Screenshot Benchmarks</a></p>
   <h1>2027 Docs-as-Code &amp; QA Screenshot Metadata &amp; Redaction Audit</h1>
-  <p><strong>Published:</strong> January 2, 2027 &nbsp;|&nbsp; <strong>Open-source CLI &amp; GitHub Action:</strong> <a href="https://github.com/founden-bot/docs-screenshot-guard">founden-bot/docs-screenshot-guard</a> (<a href="https://www.npmjs.com/package/docs-screenshot-guard"><code>docs-screenshot-guard@1.0.0</code> on npm</a>, MIT)</p>
+  <p><strong>Published:</strong> January 2, 2027 &nbsp;|&nbsp; <strong>Open-source CLI &amp; GitHub Action:</strong> <a href="https://github.com/founden-bot/docs-screenshot-guard">founden-bot/docs-screenshot-guard</a> (<a href="https://www.npmjs.com/package/docs-screenshot-guard"><code>docs-screenshot-guard@1.0.1</code> on npm</a>, MIT) &nbsp;|&nbsp; <strong>Zenodo DOI:</strong> <a href="https://zenodo.org/records/25889865"><code>10.5281/zenodo.25889865</code></a> &nbsp;|&nbsp; <a href="https://dev.to/snapapp/auditing-docs-qa-support-screenshots-for-metadata-and-acropalypse-leaks-mit-github-action--35l8">Dev.to Walkthrough</a></p>
 
   <h2>Why Technical Writers, QA Engineers, and Security Reviewers Audit Screenshots</h2>
   <p>Teams publishing Docusaurus, Mintlify, MkDocs, Sphinx, VitePress, Confluence, and Jira/Linear screenshots commit hundreds of PNG and JPEG captures every month. Raw captures commonly carry two separate classes of leaks:</p>
@@ -82,10 +82,10 @@
 
   <h2>Run in CI, GitHub Actions, or <code>pre-commit</code></h2>
   <pre><code># One-command audit in CI (exits 1 if any screenshot has metadata or trailing bytes)
-npx -y docs-screenshot-guard@1.0.0 docs/ assets/ --strict --markdown
+npx -y docs-screenshot-guard@1.0.1 docs/ assets/ --strict --markdown
 
 # Strip PNG metadata chunks and trailing bytes in place
-npx -y docs-screenshot-guard@1.0.0 docs/ --strip</code></pre>
+npx -y docs-screenshot-guard@1.0.1 docs/ --strip</code></pre>
 
   <div class="callout">
     <h2>Prevent Pixel Leaks at Capture Time on macOS</h2>

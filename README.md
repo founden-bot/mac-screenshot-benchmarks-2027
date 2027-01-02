@@ -12,7 +12,7 @@ Open, machine-readable 2027 comparison reports, 3-year Total Cost of Ownership (
 
 | App | Pricing Model | Solo 3-Yr | 5-Mac 3-Yr | 15-Mac 3-Yr | Offline OCR | Solid PII Redact | Cloud Required |
 |---|---|---:|---:|---:|---|---|---|
-| **SnapApp 0.3.46** | Free / $19.99 once ($9.99 YE26) | **$9.99-$19.99** | **$79 once** | **$299 once** | Apple Vision | Yes (solid + blur) | No (100% local) |
+| **SnapApp 0.3.54** | Free / $19.99 once ($12.99 SNAPAPP2027) | **$12.99-$19.99** | **$79 once ($51.35)** | **$299 once ($194.35)** | Apple Vision | Yes (solid + blur) | No (100% local) |
 | CleanShot X Basic | $35 + $19/yr updates | $73 | $365 | $1,095 | On-device | Yes | Optional |
 | CleanShot X Cloud Pro | $120/seat/yr | $360 | $1,800 | $5,400 | On-device | Yes | Cloud core |
 | TechSmith Snagit | $39-$48/seat/yr | $117-$144 | $585-$720 | $1,755-$2,160 | Local | Yes | Optional |
@@ -45,7 +45,7 @@ Open, machine-readable 2027 comparison reports, 3-year Total Cost of Ownership (
 brew tap founden-bot/tap && brew install --cask snapapp
 ```
 
-- **Notarized Direct Mac Download (v0.3.46, macOS 14+ Universal):** https://snapapp.im/download
+- **Notarized Direct Mac Download (v0.3.54, macOS 14+ Universal):** https://snapapp.im/download
 - **Solo Pro Lifetime ($19.99 regular / $12.99 with code `SNAPAPP2027` through Jan 15, 2027):** https://snapapp.im/pricing
 - **Solo Lifetime on itch.io ($9.99 once):** https://snapapp.itch.io/snapapp-pro-mac
 - **Team Lifetime Packs ($79 for 5 Macs / $299 Unlimited Agency, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
@@ -76,7 +76,7 @@ brew tap founden-bot/tap && brew install --cask snapapp
 
 ## December 26, 2026 Ecosystem Update (Verified Pricing & Developer Tools)
 
-- **Mac App v0.3.46 (Apple Silicon & Intel, macOS 14+):** `brew tap founden-bot/tap && brew install --cask snapapp` or [snapapp.im/download](https://snapapp.im/download).
+- **Mac App v0.3.54 (Apple Silicon & Intel, macOS 14+):** `brew tap founden-bot/tap && brew install --cask snapapp` or [snapapp.im/download](https://snapapp.im/download).
 - **Mac Team Lifetime Licences (one-time Stripe Checkout, instant VAT/EIN invoice):** 5 Macs **$79 once** ($15.80/Mac), 10 Macs **$139 once** ($13.90/Mac), Unlimited Macs **$299 once** for the whole organization ([snapapp.im/teams](https://snapapp.im/teams)).
 - **Interactive Bug-Report & SOP Templates (Jira, Linear, Notion, GitHub Issues):** [snapapp.im/templates](https://snapapp.im/templates) and hosted unlisted sharing with 20% teammate discount (`TEAMSHARE20`) at [snapapp.im/share](https://snapapp.im/share).
 - **AI Secret Redaction Benchmark (670/672 secrets hidden locally, Zenodo DOI `10.5281/zenodo.25643298`):** [snapapp.im/tools/hide-secrets-in-screenshot](https://snapapp.im/tools/hide-secrets-in-screenshot).

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>macOS Screenshot Speed, Binary Footprint &amp; Clean-Annotation Proof (2027) | SnapApp Benchmark</title>
+  <meta name="description" content="Reproducible 2027 macOS screenshot benchmark comparing SnapApp v0.3.53 (5.8 MB Universal Swift DMG, 0 Electron) vs macOS Preview, CleanShot X, Shottr, and Snagit with unedited before/after proof." />
+  <style>
+    :root { --bg: #ffffff; --surface: #f8fafc; --ink: #0f172a; --muted: #475569; --border: #e2e8f0; --primary: #0075DE; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 920px; margin: 0 auto; padding: 36px 20px 72px; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge { display: inline-block; font-size: 12px; font-weight: 600; color: var(--primary); background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 999px; padding: 4px 12px; }
+    h1 { font-size: clamp(28px, 4.5vw, 42px); line-height: 1.12; letter-spacing: -0.03em; margin: 14px 0 12px; }
+    h2 { font-size: 22px; letter-spacing: -0.02em; margin: 40px 0 12px; }
+    p.lead { font-size: 17px; color: var(--muted); max-width: 720px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
+    .btn { display: inline-flex; align-items: center; padding: 11px 18px; border-radius: 10px; font-size: 14px; font-weight: 600; }
+    .btn-primary { background: var(--primary); color: #ffffff; }
+    .btn-secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+    .codebox { background: #0f172a; color: #f8fafc; padding: 14px 16px; border-radius: 10px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; overflow-x: auto; }
+    figure { margin: 24px 0; border: 1px solid var(--border); border-radius: 14px; padding: 12px; background: var(--surface); }
+    figure img { width: 100%; height: auto; border-radius: 10px; display: block; }
+    figcaption { font-size: 12px; color: var(--muted); margin-top: 10px; text-align: center; }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 20px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13.5px; }
+    th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface); font-weight: 600; }
+    tr.own td { background: #eff6ff; }
+    .meta { font-size: 12px; color: var(--muted); margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+<main>
+  <span class="badge">CC-BY-4.0 Open Benchmark · Verified January 2, 2027</span>
+  <h1>macOS Screenshot Speed, Binary Footprint &amp; Clean-Annotation Proof (2027)</h1>
+  <p class="lead">Reproducible binary verification (<code>lipo</code>, <code>otool -L</code>, <code>shasum -a 256</code>), 4-keystroke capture-to-clipboard workflow comparison, and unedited before/after screenshots for Mac developers, QA testers, technical writers, and indie founders.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://snapapp.im/annotate-screenshot-mac?utm_source=github-pages&utm_medium=benchmark&utm_campaign=mac-speed-annotation-2027">See Interactive Proof &amp; Download (5.8 MB)</a>
+    <a class="btn btn-secondary" href="https://snapapp.im/pricing?utm_source=github-pages&utm_medium=benchmark&utm_campaign=mac-speed-annotation-2027#buy">Pro Lifetime $12.99 Once (35% Off)</a>
+    <a class="btn btn-secondary" href="https://github.com/founden-bot/snapapp/tree/main/benchmarks/mac-screenshot-speed-annotation-2027">Run verify-binary.sh on GitHub</a>
+  </div>
+  <div class="codebox">brew tap founden-bot/tap &amp;&amp; brew install --cask snapapp</div>
+
+  <h2>1. Unedited Clean-Annotation Output (SnapApp v0.3.53 on macOS)</h2>
+  <figure>
+    <img src="https://snapapp.im/images/greenshot-for-mac-editor.webp" alt="SnapApp v0.3.53 macOS editor with blurred QR code, solid-black redacted key, 1-2-3 steps, and Formal arrow" width="1800" height="1264" />
+    <figcaption>Real SnapApp v0.3.53 editor: painted-new QR blur, irreversible solid-black setup key redaction, blue 1-2-3 step badges, and Formal arrow with expanding canvas. Copy with Cmd+C.</figcaption>
+  </figure>
+
+  <h2>2. Before vs After Irreversible Solid Redaction</h2>
+  <div class="grid2">
+    <figure>
+      <img src="https://snapapp.im/images/redaction-practice.png" alt="Before redaction: raw support screenshot exposing DEMO-4826" width="1000" height="500" />
+      <figcaption>Before: Raw capture exposing DEMO-4826.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://snapapp.im/images/redaction-practice-redacted.png" alt="After solid redaction: DEMO-4826 permanently overwritten with black pixels" width="1000" height="500" />
+      <figcaption>After: Irreversible opaque RGBA blackout + EXIF-stripped PNG.</figcaption>
+    </figure>
+  </div>
+
+  <h2>3. Verified Binary &amp; Framework Footprint (SnapApp v0.3.53, Build 81)</h2>
+  <table>
+    <thead><tr><th>Check</th><th>Measured Result</th><th>Verification Command</th></tr></thead>
+    <tbody>
+      <tr><td>Notarized Universal DMG</td><td><strong>5.8 MB</strong> (6,088,004 bytes)</td><td><code>stat -f%z SnapApp-0.3.53.dmg</code></td></tr>
+      <tr><td>Unpacked SnapApp.app</td><td><strong>19.6 MB</strong> (20,116 KB)</td><td><code>du -sk SnapApp.app</code></td></tr>
+      <tr><td>Mach-O Slices</td><td><strong>7.9 MB</strong> arm64 + <strong>8.2 MB</strong> x86_64</td><td><code>lipo -detailed_info Contents/MacOS/SnapApp</code></td></tr>
+      <tr><td>Electron / Chromium / WebKit / Qt</td><td><strong>0 frameworks linked</strong></td><td><code>otool -L Contents/MacOS/SnapApp</code></td></tr>
+      <tr><td>Core Native Frameworks</td><td>AppKit, SwiftUI, ScreenCaptureKit, Vision, CoreGraphics, ImageIO, PDFKit, CryptoKit, Sparkle 2.10.0</td><td><code>otool -L</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Mac Screenshot Tools Compared (Workflow &amp; 2027 Pricing)</h2>
+  <table>
+    <thead><tr><th>Tool</th><th>Footprint &amp; Stack</th><th>Capture-to-Clipboard</th><th>Annotation &amp; Redaction</th><th>Pricing (Jan 2027)</th></tr></thead>
+    <tbody>
+      <tr class="own"><td><strong>SnapApp v0.3.53</strong></td><td>5.8 MB DMG / 19.6 MB .app (Native Swift Universal)</td><td>4 keystrokes: Cmd+Shift+2 -&gt; A/S/B -&gt; Cmd+C</td><td>Expanding canvas, Formal &amp; Doodle arrows, 1-2-3 steps, solid blackout, painted-new blur, offline Vision OCR</td><td>Free core; Pro <strong>$12.99 once</strong> (reg. $19.99); 5 Macs $51.35</td></tr>
+      <tr><td>macOS Markup / Preview</td><td>Pre-installed</td><td>Cmd+Shift+4 -&gt; thumbnail (5s) -&gt; Markup -&gt; Done</td><td>No expanding canvas, no 1-2-3 steps, Preview boxes editable unless flattened</td><td>Included with macOS</td></tr>
+      <tr><td>CleanShot X</td><td>Native macOS + Cloud / video engine</td><td>Hotkey -&gt; Quick Access -&gt; Annotate -&gt; Copy/Cloud</td><td>Rich annotations, MP4/GIF video, hosted CleanShot Cloud</td><td>$35 + $19/yr updates, or $10/user/mo Cloud Pro</td></tr>
+      <tr><td>Shottr</td><td>Lightweight native macOS</td><td>Hotkey -&gt; Annotate -&gt; Copy / Pin</td><td>Fast arrows, blur, auto-scroll, pinning; direct only</td><td>$12 once (commercial license after 30d)</td></tr>
+      <tr><td>TechSmith Snagit</td><td>~400+ MB cross-platform suite</td><td>Hotkey -&gt; Snagit Editor -&gt; Annotate -&gt; Copy</td><td>Full still + video + Screencast suite</td><td>$39/yr Individual or $48/seat/yr Business</td></tr>
+    </tbody>
+  </table>
+
+  <p class="meta">Published by O-mega Enterprise, Inc. (SnapApp). <a href="./index.html">All 2027 Mac Screenshot Benchmarks</a> · <a href="https://snapapp.im/cleanshot-x-alternative?utm_source=github-pages&utm_medium=benchmark&utm_campaign=mac-speed-annotation-2027">CleanShot X vs SnapApp</a> · <a href="https://snapapp.im/download?utm_source=github-pages&utm_medium=benchmark&utm_campaign=mac-speed-annotation-2027">Download SnapApp</a></p>
+</main>
+</body>
+</html>

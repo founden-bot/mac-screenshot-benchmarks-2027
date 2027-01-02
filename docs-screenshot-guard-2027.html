@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2027 Docs-as-Code &amp; QA Screenshot Metadata &amp; Redaction Audit (docs-screenshot-guard)</title>
+  <meta name="description" content="Reproducible 2027 benchmark auditing technical-documentation, help-center, QA bug-report, and SOC 2 compliance screenshots for PNG tEXt/iTXt/tIME metadata, trailing bytes past IEND (aCropalypse), JPEG EXIF, and Mac offline redaction workflows.">
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:920px;margin:0 auto;padding:32px 20px;color:#0f172a;line-height:1.6;background:#ffffff}
+    h1,h2{letter-spacing:-0.02em}
+    table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+    th,td{border:1px solid #e2e8f0;padding:10px 12px;text-align:left;vertical-align:top}
+    th{background:#f8fafc}
+    code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;border-radius:6px}
+    code{padding:2px 6px}
+    pre{padding:14px;overflow-x:auto}
+    .callout{border:1px solid #cbd5e1;border-radius:12px;padding:18px 20px;background:#f8fafc;margin:24px 0}
+    a{color:#0066dd}
+  </style>
+</head>
+<body>
+  <p><a href="./index.html">&larr; All 2027 Mac Screenshot Benchmarks</a></p>
+  <h1>2027 Docs-as-Code &amp; QA Screenshot Metadata &amp; Redaction Audit</h1>
+  <p><strong>Published:</strong> January 2, 2027 &nbsp;|&nbsp; <strong>Open-source CLI &amp; GitHub Action:</strong> <a href="https://github.com/founden-bot/docs-screenshot-guard">founden-bot/docs-screenshot-guard</a> (<a href="https://www.npmjs.com/package/docs-screenshot-guard"><code>docs-screenshot-guard@1.0.0</code> on npm</a>, MIT)</p>
+
+  <h2>Why Technical Writers, QA Engineers, and Security Reviewers Audit Screenshots</h2>
+  <p>Teams publishing Docusaurus, Mintlify, MkDocs, Sphinx, VitePress, Confluence, and Jira/Linear screenshots commit hundreds of PNG and JPEG captures every month. Raw captures commonly carry two separate classes of leaks:</p>
+  <ol>
+    <li><strong>Container and file-level leaks:</strong> PNG <code>tEXt</code>, <code>iTXt</code>, <code>zTXt</code>, <code>eXIf</code>, and <code>tIME</code> chunks; trailing bytes appended past PNG <code>IEND</code> (aCropalypse / crop residue); JPEG <code>APP1</code> EXIF/XMP and <code>COM</code> comment blocks; and accidental internal filenames.</li>
+    <li><strong>Pixel-level redaction leaks:</strong> reversible mosaic/Gaussian blur or unflattened annotation boxes over API keys, session cookies, and customer PII.</li>
+  </ol>
+
+  <h2>Reproducible 5-Scenario Fixture Results (<code>npm run benchmark</code>)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Scenario</th>
+        <th>Fixture Path</th>
+        <th>Findings Before <code>--strip</code></th>
+        <th>Findings After <code>--strip</code></th>
+        <th>Bytes Removed</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Docusaurus / Mintlify docs screenshot (macOS <code>tEXt</code> + <code>iTXt</code> XMP)</td>
+        <td><code>docs/img/webhook-settings.png</code></td>
+        <td>2 (<code>png_metadata_chunk</code>)</td>
+        <td>0</td>
+        <td>118 B</td>
+      </tr>
+      <tr>
+        <td>Jira / Linear QA bug screenshot (<code>tIME</code> + 84 trailing bytes past <code>IEND</code>)</td>
+        <td><code>qa/repro-checkout-500.png</code></td>
+        <td>2 (<code>png_metadata_chunk</code>, <code>png_trailing_bytes</code>)</td>
+        <td>0</td>
+        <td>103 B</td>
+      </tr>
+      <tr>
+        <td>Help-center guide (sensitive filename + <code>tEXt</code> Author)</td>
+        <td><code>docs/guides/customer-invoice-step-2.png</code></td>
+        <td>2 (<code>png_metadata_chunk</code>, <code>sensitive_filename</code>)</td>
+        <td>1 (rename file)</td>
+        <td>48 B</td>
+      </tr>
+      <tr>
+        <td>SOC 2 / Compliance JPEG (<code>APP1</code> EXIF + <code>COM</code> comment)</td>
+        <td><code>audit/q1-access-review.jpg</code></td>
+        <td>2 (<code>jpeg_exif</code>, <code>jpeg_comment</code>)</td>
+        <td>n/a (export clean PNG)</td>
+        <td>0 B</td>
+      </tr>
+      <tr>
+        <td>Clean flattened SnapApp Mac export (solid redact + 1-2-3 steps)</td>
+        <td><code>docs/img/billing-step-1.png</code></td>
+        <td>0 (<code>none</code>)</td>
+        <td>0</td>
+        <td>0 B</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Run in CI, GitHub Actions, or <code>pre-commit</code></h2>
+  <pre><code># One-command audit in CI (exits 1 if any screenshot has metadata or trailing bytes)
+npx -y docs-screenshot-guard@1.0.0 docs/ assets/ --strict --markdown
+
+# Strip PNG metadata chunks and trailing bytes in place
+npx -y docs-screenshot-guard@1.0.0 docs/ --strip</code></pre>
+
+  <div class="callout">
+    <h2>Prevent Pixel Leaks at Capture Time on macOS</h2>
+    <p>CI audits catch container metadata after commit, but cannot undo reversible blur or unredacted customer PII already written into pixels. For Mac technical writers, QA engineers, and security/compliance reviewers:</p>
+    <ul>
+      <li><strong>Zero-upload browser leak check:</strong> <a href="https://snapapp.im/tools/redaction-leak-inspector">SnapApp Redaction Leak Inspector</a> (runs locally in browser RAM).</li>
+      <li><strong>Native Mac offline capture &amp; annotation:</strong> <a href="https://snapapp.im/docs-screenshots">SnapApp for Mac</a> (5.8 MB native Swift Universal DMG, notarized by Apple, zero cloud uploads): irreversible solid-black redaction, painted-new blur, auto-numbered <code>1-2-3</code> steps, scrolling capture, and offline Apple Vision OCR.</li>
+      <li><strong>One-time Stripe pricing (no subscription):</strong> Free core capture and markup; Pro Lifetime is $12.99 once during the New Year Offer (through January 15, 2027; $19.99 regular); Team Packs are $51.35 once for 5 Macs ($79 regular), $90.35 for 10 Macs ($139 regular), or $194.35 Unlimited Org ($299 regular) with instant Stripe VAT/EIN invoicing.</li>
+      <li><strong>Install on Mac:</strong> <code>brew tap founden-bot/tap &amp;&amp; brew install --cask snapapp</code> or download at <a href="https://snapapp.im/download">snapapp.im/download</a>.</li>
+    </ul>
+  </div>
+</body>
+</html>

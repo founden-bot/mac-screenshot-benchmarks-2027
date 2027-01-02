@@ -91,7 +91,7 @@ npx -y docs-screenshot-guard@1.0.0 docs/ --strip</code></pre>
     <h2>Prevent Pixel Leaks at Capture Time on macOS</h2>
     <p>CI audits catch container metadata after commit, but cannot undo reversible blur or unredacted customer PII already written into pixels. For Mac technical writers, QA engineers, and security/compliance reviewers:</p>
     <ul>
-      <li><strong>Zero-upload browser leak check:</strong> <a href="https://snapapp.im/tools/redaction-leak-inspector">SnapApp Redaction Leak Inspector</a> (runs locally in browser RAM).</li>
+      <li><strong>Zero-upload browser leak check:</strong> <a href="https://snapapp.im/tools/redaction-leak-check">SnapApp Redaction Leak Inspector</a> (runs locally in browser RAM).</li>
       <li><strong>Native Mac offline capture &amp; annotation:</strong> <a href="https://snapapp.im/docs-screenshots">SnapApp for Mac</a> (5.8 MB native Swift Universal DMG, notarized by Apple, zero cloud uploads): irreversible solid-black redaction, painted-new blur, auto-numbered <code>1-2-3</code> steps, scrolling capture, and offline Apple Vision OCR.</li>
       <li><strong>One-time Stripe pricing (no subscription):</strong> Free core capture and markup; Pro Lifetime is $12.99 once during the New Year Offer (through January 15, 2027; $19.99 regular); Team Packs are $51.35 once for 5 Macs ($79 regular), $90.35 for 10 Macs ($139 regular), or $194.35 Unlimited Org ($299 regular) with instant Stripe VAT/EIN invoicing.</li>
       <li><strong>Install on Mac:</strong> <code>brew tap founden-bot/tap &amp;&amp; brew install --cask snapapp</code> or download at <a href="https://snapapp.im/download">snapapp.im/download</a>.</li>

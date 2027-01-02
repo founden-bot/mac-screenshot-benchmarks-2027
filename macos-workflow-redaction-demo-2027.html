@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Interactive Visual Proof: Offline Mac API-Key &amp; PII Screenshot Redaction + macOS Workflow Kit (SnapApp v0.3.54)</title>
+<meta name="description" content="Interactive before/after visual proof showing why blur and pixelation fail (89/90 mosaics and 60/60 blurs recovered) vs irreversible local solid redaction in SnapApp v0.3.54 for Mac, plus double-click Keyboard Maestro, Alfred, PopClip, BetterTouchTool, and AppleScript workflows." />
+<link rel="canonical" href="https://snapapp.im/redact-screenshot-mac" />
+<style>
+  :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--primary:#0075de;--border:#e2e8f0}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .wrap{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+  .badge{display:inline-block;padding:4px 12px;border-radius:999px;background:#e0f2fe;color:#0369a1;font-size:13px;font-weight:600}
+  h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:14px 0 12px;letter-spacing:-0.02em}
+  h2{font-size:22px;margin:36px 0 12px}
+  p.lead{font-size:17px;color:var(--muted);max-width:740px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;margin:20px 0;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+  button.mode{padding:9px 16px;border-radius:10px;border:1px solid var(--border);background:#fff;color:var(--ink);font-weight:600;cursor:pointer;font-size:14px}
+  button.mode.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+  .ticket{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#fff}
+  .ticket-head{background:#f1f5f9;padding:12px 16px;display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--muted)}
+  .ticket-body{padding:18px 16px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;display:grid;gap:10px}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;background:#f8fafc;border:1px solid #eef2f7}
+  .lbl{min-width:165px;color:var(--muted);font-family:-apple-system,sans-serif;font-weight:600;font-size:13px}
+  .val{padding:3px 8px;border-radius:6px}
+  .state-exposed .val{background:#fee2e2;color:#991b1b}
+  .state-blur .val{background:#fef3c7;color:#92400e;filter:blur(4px)}
+  .state-solid .val{background:#0f172a;color:#0f172a;user-select:none}
+  .verdict{margin-top:14px;padding:12px 14px;border-radius:10px;font-size:14px;font-weight:500}
+  .verdict.warn{background:#fef2f2;color:#991b1b;border:1px solid #fecaca}
+  .verdict.ok{background:#f0fdf4;color:#166534;border:1px solid #bbf7d0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .tool{border:1px solid var(--border);border-radius:12px;padding:16px;background:#fff}
+  .tool h3{margin:0 0 6px;font-size:16px}
+  .tool p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  a.btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px}
+  a.btn-primary{background:var(--primary);color:#fff}
+  a.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--border)}
+  code.brew{display:block;background:#0f172a;color:#7dd3fc;padding:14px 16px;border-radius:12px;font-size:14px;overflow-x:auto;margin:12px 0}
+  .cta-bar{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+  footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SnapApp","operatingSystem":"macOS 14 Sonoma or later","applicationCategory":"UtilitiesApplication","softwareVersion":"0.3.54","downloadUrl":"https://snapapp.im/download","url":"https://snapapp.im","offers":{"@type":"Offer","price":"12.99","priceCurrency":"USD","url":"https://snapapp.im/pro"}}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">SnapApp v0.3.54 for Mac · Interactive Visual Proof &amp; Workflow Kit</span>
+  <h1>Why Blurring Fails QA &amp; Support Screenshots (89/90 Mosaics Recovered) vs. 1-Click Offline Solid Redaction</h1>
+  <p class="lead">Toggle the interactive ticket below to compare exposed credentials, reversible Gaussian blur, and SnapApp v0.3.54's irreversible solid pixel blackout powered by on-device Apple Vision OCR (zero cloud uploads, 5.9 MB Apple-notarized native Swift).</p>
+  <div class="card">
+    <div class="controls">
+      <button class="mode active" onclick="setMode('exposed',this)">1. Raw Capture (Exposed)</button>
+      <button class="mode" onclick="setMode('blur',this)">2. Ordinary Blur (Leaks 60/60)</button>
+      <button class="mode" onclick="setMode('solid',this)">3. SnapApp v0.3.54 Solid Redact (Irreversible)</button>
+    </div>
+    <div id="ticket" class="ticket state-exposed">
+      <div class="ticket-head"><span>QA Bug Report #418 · Production Billing Webhook</span><span>Fictional Sample Data</span></div>
+      <div class="ticket-body">
+        <div class="row"><span class="lbl">Payment Secret Token</span><span class="val" data-raw="demo_secret_token_9x4k2m7p0001">demo_secret_token_9x4k2m7p0001</span></div>
+        <div class="row"><span class="lbl">Cloud Access Key ID</span><span class="val" data-raw="DEMO_CLOUD_KEY_7F92A4C1">DEMO_CLOUD_KEY_7F92A4C1</span></div>
+        <div class="row"><span class="lbl">Bearer Session Token</span><span class="val" data-raw="Bearer demo.header.payload.sig">Bearer demo.header.payload.sig</span></div>
+        <div class="row"><span class="lbl">Customer Record ID</span><span class="val" data-raw="900-42-1873">900-42-1873</span></div>
+      </div>
+    </div>
+    <div id="verdict" class="verdict warn">Exposed: Pasting this raw capture into Jira, Linear, Zendesk, or GitHub immediately leaks 4 sensitive tokens.</div>
+  </div>
+  <h2>Install SnapApp v0.3.54 on macOS 14+ (Apple Silicon &amp; Intel)</h2>
+  <p>Core screenshot capture and markup are free forever. Pro Lifetime unlocks unlimited offline solid redaction, Apple Vision OCR, scrolling capture, and 1-2-3 step guides across all your Macs for <strong>$12.99 once</strong> through Jan 15, 2027 (<code>SNAPAPP2027</code>, $19.99 regular) or <strong>$51.35 once for a 5-Mac Team Pack</strong>.</p>
+  <code class="brew">brew tap founden-bot/tap &amp;&amp; brew install --cask snapapp</code>
+  <div class="cta-bar">
+    <a class="btn btn-primary" href="https://snapapp.im/download?utm_source=ghpages&amp;utm_medium=visual-demo&amp;utm_campaign=v0354">Download Notarized DMG (5.9 MB)</a>
+    <a class="btn btn-ghost" href="https://snapapp.im/pro?utm_source=ghpages&amp;utm_medium=visual-demo&amp;utm_campaign=v0354">Unlock Pro Lifetime ($12.99 once)</a>
+    <a class="btn btn-ghost" href="https://snapapp.im/teams?utm_source=ghpages&amp;utm_medium=visual-demo&amp;utm_campaign=v0354">Team Packs ($51.35 / 5 Macs)</a>
+    <a class="btn btn-ghost" href="https://snapapp.im/pr-bug-screenshots?utm_source=ghpages&amp;utm_medium=visual-demo&amp;utm_campaign=v0354">Try Browser Bug-Report Redactor</a>
+  </div>
+  <h2>Double-Click macOS Workflow Integrations (snapapp://)</h2>
+  <div class="grid">
+    <div class="tool"><h3>Keyboard Maestro (.kmmacros)</h3><p>4 ready-to-import macros for offline auto-redaction capture, scrolling capture, 1-2-3 guides, and opening local PNGs.</p><a class="btn btn-ghost" href="https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54-Workflows.kmmacros">Download .kmmacros</a></div>
+    <div class="tool"><h3>Alfred 5 (.alfredworkflow)</h3><p>Keyword triggers (<code>snap</code>, <code>snapscroll</code>, <code>snapguide</code>, <code>snapopen</code>) wired directly to SnapApp.</p><a class="btn btn-ghost" href="https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54.alfredworkflow">Download .alfredworkflow</a></div>
+    <div class="tool"><h3>PopClip (.popclipextz)</h3><p>1-click PopClip action to launch SnapApp capture and offline redaction straight from any Mac app.</p><a class="btn btn-ghost" href="https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapAppRedact.popclipextz">Download .popclipextz</a></div>
+    <div class="tool"><h3>BetterTouchTool (.bttpreset)</h3><p>Named triggers ready to bind to Trackpad gestures, Stream Deck keys, or Mac shortcuts.</p><a class="btn btn-ghost" href="https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54.bttpreset">Download .bttpreset</a></div>
+    <div class="tool"><h3>AppleScript &amp; Shortcuts</h3><p>Native AppleScript quick-picker menu and Apple Shortcuts <code>Open URLs</code> setup for macOS 14+.</p><a class="btn btn-ghost" href="https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-Quick-Launcher.applescript">Download .applescript</a></div>
+    <div class="tool"><h3>CI Leak Guard (MIT)</h3><p>Pair with <code>docs-screenshot-guard</code> in GitHub Actions or pre-commit to catch leaks before merge.</p><a class="btn btn-ghost" href="https://github.com/founden-bot/docs-screenshot-guard">View MIT Repo</a></div>
+  </div>
+  <footer>Built by O-mega Enterprise, Inc. · Full empirical methodology: <a href="https://snapapp.im/blog/read-back-a-pixelated-card-number">read-back-a-pixelated-card-number</a> · <a href="https://founden-bot.github.io/mac-screenshot-benchmarks-2027/">All 2027 Benchmarks</a></footer>
+</div>
+<script>
+function setMode(m,btn){
+  document.querySelectorAll('button.mode').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+  var t=document.getElementById('ticket');t.className='ticket state-'+m;
+  t.querySelectorAll('.val').forEach(function(el){el.textContent=m==='solid'?'██████████████████████':el.getAttribute('data-raw');});
+  var v=document.getElementById('verdict');
+  if(m==='exposed'){v.className='verdict warn';v.textContent='Exposed: Pasting this raw capture into Jira, Linear, Zendesk, or GitHub immediately leaks 4 sensitive tokens.';}
+  else if(m==='blur'){v.className='verdict warn';v.textContent='Reversible Risk: In our 150-image benchmark, a simple script recovered 16-digit numbers from 89/90 mosaics and 60/60 Gaussian blurs.';}
+  else{v.className='verdict ok';v.textContent='Protected (Irreversible): SnapApp v0.3.54 detects Stripe, AWS, GitHub, Slack, Google keys, JWTs, emails, and SSNs offline via Apple Vision and overwrites pixels with solid black blocks before copy. Zero cloud uploads.';}
+}
+</script>
+</body>
+</html>
